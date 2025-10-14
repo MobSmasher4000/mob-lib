@@ -102,6 +102,8 @@ $RECYCLE.BIN/
 
 .gradle
 build/
+run/
+run-datas
 
 # Ignore Gradle GUI config
 gradle-app.setting
