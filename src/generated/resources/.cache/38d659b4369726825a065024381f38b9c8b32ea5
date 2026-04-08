@@ -1,0 +1,4 @@
+// 1.20.1	2026-04-08T16:34:44.4453877	Tags for minecraft:item mod id mob_lib
+932de80c43dc4a68311ab77418fe636e6af98b3e data/mob_lib/tags/items/mob_upgrade.json
+2834f6d989fc49e2453f6f4718d178258e472b76 data/mob_lib/tags/items/mob_upgrade_amount.json
+90528640f915cdd9b962c22d66edd079fdc89c5a data/mob_lib/tags/items/mob_upgrade_speed.json

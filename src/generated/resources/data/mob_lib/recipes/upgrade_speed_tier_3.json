@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:emerald"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "minecraft:clock"
+    },
+    "U": {
+      "item": "mob_lib:upgrade_speed_tier_2"
+    }
+  },
+  "pattern": [
+    "SDS",
+    "CUC",
+    "SDS"
+  ],
+  "result": {
+    "item": "mob_lib:upgrade_speed_tier_3"
+  },
+  "show_notification": true
+}

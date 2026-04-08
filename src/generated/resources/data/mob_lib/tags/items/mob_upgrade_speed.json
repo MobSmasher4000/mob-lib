@@ -1,0 +1,8 @@
+{
+  "values": [
+    "mob_lib:upgrade_speed_tier_1",
+    "mob_lib:upgrade_speed_tier_2",
+    "mob_lib:upgrade_speed_tier_3",
+    "mob_lib:upgrade_speed_tier_4"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:clock"
+    },
+    "S": {
+      "item": "minecraft:sugar"
+    },
+    "U": {
+      "item": "mob_lib:upgrade_base"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "CUC",
+    "SCS"
+  ],
+  "result": {
+    "item": "mob_lib:upgrade_speed_tier_1"
+  },
+  "show_notification": true
+}
