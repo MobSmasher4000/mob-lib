@@ -1,0 +1,24 @@
+{
+  "creativetab.mob_lib": "Mob Lib",
+
+  "item.mob_lib.upgrade_base": "Upgrade Base",
+
+  "item.mob_lib.upgrade_speed_tier_1": "Speed Upgrade 1",
+  "item.mob_lib.upgrade_speed_tier_2": "Speed Upgrade 2",
+  "item.mob_lib.upgrade_speed_tier_3": "Speed Upgrade 3",
+  "item.mob_lib.upgrade_speed_tier_4": "Speed Upgrade 4",
+
+  "item.mob_lib.upgrade_amount_tier_1": "Amount Upgrade 1",
+  "item.mob_lib.upgrade_amount_tier_2": "Amount Upgrade 2",
+  "item.mob_lib.upgrade_amount_tier_3": "Amount Upgrade 3",
+  "item.mob_lib.upgrade_amount_tier_4": "Amount Upgrade 4",
+  "item.mob_lib.upgrade_amount_tier_5": "Amount Upgrade 5",
+  "item.mob_lib.upgrade_amount_tier_6": "Amount Upgrade 6",
+
+  "item.mob_lib.upgrade_tier_1": "Speed-Amount Upgrade 1",
+  "item.mob_lib.upgrade_tier_2": "Speed-Amount Upgrade 2",
+  "item.mob_lib.upgrade_tier_3": "Speed-Amount Upgrade 3",
+  "item.mob_lib.upgrade_tier_4": "Speed-Amount Upgrade 4",
+  "item.mob_lib.upgrade_tier_5": "Speed-Amount Upgrade 5",
+  "item.mob_lib.upgrade_tier_6": "Speed-Amount Upgrade 6"
+}

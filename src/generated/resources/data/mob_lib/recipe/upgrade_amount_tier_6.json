@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "mob_lib:upgrade_amount_tier_5"
+    },
+    "M": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MBM",
+    "MMM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mob_lib:upgrade_amount_tier_6"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "mob_lib:upgrade_base"
+    },
+    "M": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MBM",
+    "MMM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mob_lib:upgrade_amount_tier_1"
+  }
+}

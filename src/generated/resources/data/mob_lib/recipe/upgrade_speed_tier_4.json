@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "minecraft:clock"
+    },
+    "U": {
+      "item": "mob_lib:upgrade_speed_tier_3"
+    }
+  },
+  "pattern": [
+    "SDS",
+    "CUC",
+    "SDS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mob_lib:upgrade_speed_tier_4"
+  }
+}
