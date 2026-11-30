@@ -7,6 +7,7 @@ import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import org.mob.mob_lib.block.ModBlocks;
 import org.mob.mob_lib.item.ModItems;
 
 public class ModCreativeTab {
@@ -38,7 +39,11 @@ public class ModCreativeTab {
                         pOutput.accept(ModItems.UPGRADE_TIER_5.get());
                         pOutput.accept(ModItems.UPGRADE_TIER_6.get());
 
-
+                        pOutput.accept(ModBlocks.ITEM_INPUT_HATCH.get());
+                        pOutput.accept(ModBlocks.ITEM_OUTPUT_HATCH.get());
+                        pOutput.accept(ModBlocks.FLUID_INPUT_HATCH.get());
+                        pOutput.accept(ModBlocks.FLUID_OUTPUT_HATCH.get());
+                        pOutput.accept(ModBlocks.ENERGY_INPUT_HATCH.get());
                     })
                     .build());
 

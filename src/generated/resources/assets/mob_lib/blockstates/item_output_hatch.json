@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mob_lib:block/item_output_hatch"
+    }
+  }
+}

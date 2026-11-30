@@ -20,5 +20,11 @@
   "item.mob_lib.upgrade_tier_3": "Speed-Amount Upgrade 3",
   "item.mob_lib.upgrade_tier_4": "Speed-Amount Upgrade 4",
   "item.mob_lib.upgrade_tier_5": "Speed-Amount Upgrade 5",
-  "item.mob_lib.upgrade_tier_6": "Speed-Amount Upgrade 6"
+  "item.mob_lib.upgrade_tier_6": "Speed-Amount Upgrade 6",
+
+  "block.mob_lib.energy_input_hatch": "Energy Input Hatch",
+  "block.mob_lib.item_input_hatch": "Item Input Bus",
+  "block.mob_lib.item_output_hatch": "Item Output Bus",
+  "block.mob_lib.fluid_input_hatch": "Fluid Input Hatch",
+  "block.mob_lib.fluid_output_hatch": "Fluid Output Hatch"
 }
